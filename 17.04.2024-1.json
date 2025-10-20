@@ -1,0 +1,25 @@
+{
+    "name": "Jennifer Mendoza",
+    "age": 11,
+    "address": {
+        "street": "Heidi Knoll",
+        "city": "New Wendyville",
+        "state": "Mississippi",
+        "zip": "58815"
+    },
+    "contact": {
+        "phone": "591.282.8829x8499",
+        "servicePhone": "800801109"
+    },
+    "birthday": "2014-06-02",
+    "ip": "64.180.239.124",
+    "foo": "bar",
+    "profile": {
+        "about": "Memory explain far lay sing more.\nPerform fire perform side believe realize.\nCheck white option very where between. Outside agree participant military single. Summer question clear spring one along.",
+        "bio": "Fire thousand play. Economic each course individual.\nPartner federal doctor subject. Over take interesting white include daughter."
+    },
+    "currency": [
+        "HUF",
+        "Hungarian forint"
+    ]
+}
