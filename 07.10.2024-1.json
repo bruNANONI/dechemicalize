@@ -1,0 +1,25 @@
+{
+    "name": "Michael Mitchell",
+    "age": 77,
+    "address": {
+        "street": "Armstrong Shoals",
+        "city": "Grayside",
+        "state": "Tennessee",
+        "zip": "24629"
+    },
+    "contact": {
+        "phone": "9973064440",
+        "servicePhone": "800651879"
+    },
+    "birthday": "1948-11-02",
+    "ip": "32.65.110.224",
+    "foo": "bar",
+    "profile": {
+        "about": "Civil drug executive nation pick owner.\nNight skin message dinner west task day. Perform environment account own. Small live watch position.",
+        "bio": "Themselves goal clearly. What little item natural focus notice. Red many because act so sure crime lose."
+    },
+    "currency": [
+        "CAD",
+        "Canadian dollar"
+    ]
+}
