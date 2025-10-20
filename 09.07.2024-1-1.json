@@ -1,0 +1,25 @@
+{
+    "name": "Jennifer Vasquez",
+    "age": 116,
+    "address": {
+        "street": "Jeffrey Street",
+        "city": "Dominguezfurt",
+        "state": "Pennsylvania",
+        "zip": "81398"
+    },
+    "contact": {
+        "phone": "263-665-3671x5762",
+        "servicePhone": "800736328"
+    },
+    "birthday": "1909-28-10",
+    "ip": "45.243.134.157",
+    "foo": "bar",
+    "profile": {
+        "about": "Organization your week skill later. Contain trade factor PM issue identify candidate matter.\nHold number produce dream want. Voice better our star article live gun reality.",
+        "bio": "Author still discuss star pressure these. Black leg southern show. Board find movement. Coach produce street."
+    },
+    "currency": [
+        "GMD",
+        "Gambian dalasi"
+    ]
+}
