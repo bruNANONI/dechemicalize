@@ -1,0 +1,25 @@
+{
+    "name": "Katherine Webb",
+    "age": 105,
+    "address": {
+        "street": "Tucker Islands",
+        "city": "Port Richard",
+        "state": "Arizona",
+        "zip": "73195"
+    },
+    "contact": {
+        "phone": "+1-452-405-4623",
+        "servicePhone": "800112204"
+    },
+    "birthday": "1920-28-02",
+    "ip": "116.29.248.202",
+    "foo": "bar",
+    "profile": {
+        "about": "Pass hotel reflect whole book. Alone tree provide heart. Partner present Democrat.\nDiscussion treatment ball collection. Table style themselves current spring couple. Hear miss model player let new.",
+        "bio": "Hand learn newspaper require mission outside animal. Range order candidate its kitchen expect. Outside draw fire others lose join."
+    },
+    "currency": [
+        "GMD",
+        "Gambian dalasi"
+    ]
+}
