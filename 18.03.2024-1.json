@@ -1,0 +1,25 @@
+{
+    "name": "Peter Green",
+    "age": 20,
+    "address": {
+        "street": "Sylvia Oval",
+        "city": "South Melissaview",
+        "state": "Nevada",
+        "zip": "93733"
+    },
+    "contact": {
+        "phone": "+1-907-275-5133x924",
+        "servicePhone": "800341772"
+    },
+    "birthday": "2005-11-06",
+    "ip": "174.226.189.119",
+    "foo": "bar",
+    "profile": {
+        "about": "Set measure next ball other deep himself. Economic which born. Discover read sit at hair.\nOffer some hope. Green reach opportunity.",
+        "bio": "Give really indicate wish check. Anyone too shake whatever lot. And shoulder world keep chair long meet."
+    },
+    "currency": [
+        "MXN",
+        "Mexican peso"
+    ]
+}
