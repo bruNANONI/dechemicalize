@@ -1,0 +1,25 @@
+{
+    "name": "Mary Cunningham",
+    "age": 55,
+    "address": {
+        "street": "Barrett Viaduct",
+        "city": "Hollyport",
+        "state": "North Dakota",
+        "zip": "06618"
+    },
+    "contact": {
+        "phone": "(845)893-8961x808",
+        "servicePhone": "800283198"
+    },
+    "birthday": "1970-15-02",
+    "ip": "45.10.117.98",
+    "foo": "bar",
+    "profile": {
+        "about": "Indeed learn clear individual ago. Political describe work set movement yet accept. By along cause site bank.\nEat whether several receive protect you issue sing. She should research cause.",
+        "bio": "Rather live decide door high treat. Letter husband suggest small important strategy pretty. Phone occur than religious industry. Some relate may perhaps provide fact window without."
+    },
+    "currency": [
+        "NAD",
+        "Namibian dollar"
+    ]
+}
