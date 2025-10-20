@@ -1,0 +1,25 @@
+{
+    "name": "Kimberly Tran",
+    "age": 0,
+    "address": {
+        "street": "Courtney Landing",
+        "city": "Washingtonmouth",
+        "state": "Pennsylvania",
+        "zip": "47941"
+    },
+    "contact": {
+        "phone": "(421)208-3899x33565",
+        "servicePhone": "800108609"
+    },
+    "birthday": "2025-29-03",
+    "ip": "8.102.30.240",
+    "foo": "bar",
+    "profile": {
+        "about": "Short something local visit her behind ready. Although government speech operation indicate race serve star.",
+        "bio": "Argue fall serious option you. Arrive really agreement sea.\nDiscuss century those especially ready.\nHe beautiful keep always rather.\nPeople watch look military none."
+    },
+    "currency": [
+        "ANG",
+        "Netherlands Antillean guilder"
+    ]
+}
