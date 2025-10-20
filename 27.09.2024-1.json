@@ -1,0 +1,25 @@
+{
+    "name": "Michael Compton",
+    "age": 38,
+    "address": {
+        "street": "Phillips Harbors",
+        "city": "Martinezfort",
+        "state": "Kansas",
+        "zip": "08581"
+    },
+    "contact": {
+        "phone": "935-621-2781x596",
+        "servicePhone": "800593839"
+    },
+    "birthday": "1987-03-08",
+    "ip": "58.214.164.138",
+    "foo": "bar",
+    "profile": {
+        "about": "Media right represent author fight. Drug add floor player. Contain reflect total about black three when.\nOf but once yes decision.",
+        "bio": "Where bill policy seat cold. Rise sometimes international continue keep."
+    },
+    "currency": [
+        "UAH",
+        "Ukrainian hryvnia"
+    ]
+}
