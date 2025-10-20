@@ -1,0 +1,25 @@
+{
+    "name": "Judy Bauer",
+    "age": 19,
+    "address": {
+        "street": "John Rapid",
+        "city": "Mooreshire",
+        "state": "Connecticut",
+        "zip": "10995"
+    },
+    "contact": {
+        "phone": "704.491.5392x1945",
+        "servicePhone": "800131988"
+    },
+    "birthday": "2006-12-12",
+    "ip": "192.238.112.234",
+    "foo": "bar",
+    "profile": {
+        "about": "Already from world maintain. Economic many senior maintain side require different.\nAudience past floor many. Art use talk knowledge lawyer. Story buy ever husband their appear special.",
+        "bio": "Easy move debate activity respond them. Especially eye each case member care deal."
+    },
+    "currency": [
+        "BYR",
+        "Belarusian ruble"
+    ]
+}
