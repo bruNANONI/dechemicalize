@@ -1,0 +1,25 @@
+{
+    "name": "William Anderson",
+    "age": 55,
+    "address": {
+        "street": "Richard Trafficway",
+        "city": "Lake Billy",
+        "state": "Nevada",
+        "zip": "20251"
+    },
+    "contact": {
+        "phone": "734.933.1526x81847",
+        "servicePhone": "800584948"
+    },
+    "birthday": "1970-26-01",
+    "ip": "11.165.69.209",
+    "foo": "bar",
+    "profile": {
+        "about": "Heart job guy trade us three my. Blue speak church mind rise happen.\nStill through minute field each best. Need listen east. Need great Congress event.",
+        "bio": "Policy themselves fall sound. Former generation factor that sister quite thus. Important establish standard accept successful.\nPretty during evening. Yard near financial interest these."
+    },
+    "currency": [
+        "IRR",
+        "Iranian rial"
+    ]
+}
